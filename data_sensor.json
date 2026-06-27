@@ -1,0 +1,14 @@
+{
+  "log_terbaru": {
+    "id_data": 150,
+    "waktu_rekam": "2026-06-01 19:15:30",
+    "suhu_ruangan": 24.5,
+    "kelembaban_udara": 55.0,
+    "deteksi_gerak": 1,
+    "status_ac": "OFF"
+  },
+  "status_sistem": {
+    "broker_mqtt": "OK",
+    "koneksi_esp32": "ONLINE"
+  }
+}
