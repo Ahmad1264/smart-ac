@@ -1,0 +1,19 @@
+Description=Flask Server Dashboard AC Cerdas
+After=network.target
+
+[Service]
+User=pi
+WorkingDirectory=/home/pi/smart-ac
+Environment="PATH=/home/pi/smart-ac/venv/bin"
+ExecStart=/home/pi/smart-ac/venv/bin/python app.py
+Restart=always
+
+[Install]
+WantedBy=multi-user.target
+```
+
+Cara mengaktifkannya:
+```bash
+sudo systemctl daemon-reload
+sudo systemctl enable flask-ac.service
+sudo systemctl start flask-ac.service
